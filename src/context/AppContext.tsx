@@ -4,14 +4,10 @@ import {
   AppSettings,
   AppStats,
   Ayah,
-  DailyPrayerData,
   DhikrItem,
-  Language,
   LocationCoords,
   PrayerData,
   Surah,
-  ThemeMode,
-  TimeFormat,
 } from '../types';
 import { fetchPrayerTimes } from '../services/aladhanService';
 import { fetchSurahAyahs, fetchSurahs } from '../services/quranService';
@@ -85,14 +81,15 @@ export const AppProvider = ({ children }: PropsWithChildren) => {
   const [stats, setStats] = useState<AppStats>(defaultStats);
   const [loading, setLoading] = useState(true);
 
-  const refreshPrayerData = async () => {
+  const refreshPrayerData = async (overrideSettings?: AppSettings) => {
+    const effectiveSettings = overrideSettings ?? settings;
     try {
-      const coords = await getLocation(settings);
+      const coords = await getLocation(effectiveSettings);
       setCurrentLocation(coords);
-      const data = await fetchPrayerTimes(coords.latitude, coords.longitude, settings.calculationMethod);
+      const data = await fetchPrayerTimes(coords.latitude, coords.longitude, effectiveSettings.calculationMethod);
       setPrayerData(data);
       await storage.set(STORAGE_KEYS.prayerData, data);
-      if (settings.notificationsEnabled) {
+      if (effectiveSettings.notificationsEnabled) {
         await schedulePrayerNotifications(data.today.timings);
       }
     } catch {
@@ -118,7 +115,7 @@ export const AppProvider = ({ children }: PropsWithChildren) => {
     }
 
     if (changes.language || changes.calculationMethod || changes.autoLocation || changes.manualLocation) {
-      await refreshPrayerData();
+      await refreshPrayerData(next);
     }
   };
 
@@ -170,7 +167,7 @@ export const AppProvider = ({ children }: PropsWithChildren) => {
           await setupNotifications();
         }
 
-        await refreshPrayerData();
+        await refreshPrayerData(nextSettings);
       } finally {
         setLoading(false);
       }
