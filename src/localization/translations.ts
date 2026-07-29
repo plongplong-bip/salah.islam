@@ -1,0 +1,30 @@
+import { Language } from '../types';
+
+type Dictionary = Record<string, string>;
+
+export const translations: Record<Language, Dictionary> = {
+  en: {
+    appTitle: 'Salah Islam', prayerTimes: 'Prayer Times', qibla: 'Qibla', quran: 'Quran', dhikr: 'Dhikr', more: 'More',
+    nextPrayer: 'Next Prayer', countdown: 'Countdown', location: 'Location', loading: 'Loading...',
+    search: 'Search', bookmarks: 'Bookmarks', settings: 'Settings', islamicCalendar: 'Islamic Calendar',
+    language: 'Language', theme: 'Theme', light: 'Light', dark: 'Dark', notifications: 'Notifications',
+    autoLocation: 'Auto location', manualLocation: 'Manual location', latitude: 'Latitude', longitude: 'Longitude',
+    calculationMethod: 'Calculation Method', timeFormat: 'Time Format', upcomingEvents: 'Upcoming Events',
+    stats: 'App Statistics', prayersTracked: 'Prayers Tracked', dhikrCount: 'Total Dhikr Count',
+  },
+  ru: {
+    appTitle: 'Salah Islam', prayerTimes: 'Время намаза', qibla: 'Кибла', quran: 'Коран', dhikr: 'Зикр', more: 'Ещё',
+    nextPrayer: 'Следующий намаз', countdown: 'Обратный отсчёт', location: 'Локация', loading: 'Загрузка...',
+    search: 'Поиск', bookmarks: 'Закладки', settings: 'Настройки', islamicCalendar: 'Исламский календарь',
+    language: 'Язык', theme: 'Тема', light: 'Светлая', dark: 'Тёмная', notifications: 'Уведомления',
+    autoLocation: 'Автоопределение', manualLocation: 'Ручная локация', latitude: 'Широта', longitude: 'Долгота',
+    calculationMethod: 'Метод расчёта', timeFormat: 'Формат времени', upcomingEvents: 'Ближайшие события',
+    stats: 'Статистика', prayersTracked: 'Отмечено намазов', dhikrCount: 'Всего зикров',
+  },
+  uz: { appTitle: 'Salah Islam', prayerTimes: 'Namoz vaqtlari', qibla: 'Qibla', quran: 'Qurʼon', dhikr: 'Zikr', more: 'Koʻproq', nextPrayer: 'Keyingi namoz', countdown: 'Hisoblagich', location: 'Joylashuv', loading: 'Yuklanmoqda...', search: 'Qidirish', bookmarks: 'Saqlanganlar', settings: 'Sozlamalar', islamicCalendar: 'Hijriy kalendar', language: 'Til', theme: 'Mavzu', light: 'Yorugʻ', dark: 'Qorongʻi', notifications: 'Bildirishnomalar', autoLocation: 'Avto joylashuv', manualLocation: 'Qoʻlda joylashuv', latitude: 'Kenglik', longitude: 'Uzunlik', calculationMethod: 'Hisoblash usuli', timeFormat: 'Vaqt formati', upcomingEvents: 'Yaqin voqealar', stats: 'Statistika', prayersTracked: 'Namozlar', dhikrCount: 'Jami zikr' },
+  tg: { appTitle: 'Salah Islam', prayerTimes: 'Вақти намоз', qibla: 'Қибла', quran: 'Қуръон', dhikr: 'Зикр', more: 'Бештар', nextPrayer: 'Намози навбатӣ', countdown: 'Шуморакунак', location: 'Ҷойгиршавӣ', loading: 'Боргирӣ...', search: 'Ҷустуҷӯ', bookmarks: 'Нишонаҳо', settings: 'Танзимот', islamicCalendar: 'Тақвими ҳиҷрӣ', language: 'Забон', theme: 'Мавзӯъ', light: 'Рӯшан', dark: 'Тира', notifications: 'Огоҳӣ', autoLocation: 'Ҷойгиркунии худкор', manualLocation: 'Ҷойгиркунии дастӣ', latitude: 'Арз', longitude: 'Тӯл', calculationMethod: 'Усули ҳисоб', timeFormat: 'Формати вақт', upcomingEvents: 'Рӯйдодҳои наздик', stats: 'Омор', prayersTracked: 'Намозҳои сабтшуда', dhikrCount: 'Ҷами зикр' },
+  ky: { appTitle: 'Salah Islam', prayerTimes: 'Намаз убакыттары', qibla: 'Кыбыла', quran: 'Куран', dhikr: 'Зикир', more: 'Дагы', nextPrayer: 'Кийинки намаз', countdown: 'Санагыч', location: 'Жайгашуу', loading: 'Жүктөлүүдө...', search: 'Издөө', bookmarks: 'Белгилер', settings: 'Жөндөөлөр', islamicCalendar: 'Хижрий календары', language: 'Тил', theme: 'Тема', light: 'Жарык', dark: 'Караңгы', notifications: 'Билдирмелер', autoLocation: 'Авто жайгашуу', manualLocation: 'Кол менен жайгашуу', latitude: 'Тууралык', longitude: 'Узундук', calculationMethod: 'Эсептөө ыкмасы', timeFormat: 'Убакыт форматы', upcomingEvents: 'Жакын окуялар', stats: 'Статистика', prayersTracked: 'Намаз эсеби', dhikrCount: 'Зикир саны' },
+  fr: { appTitle: 'Salah Islam', prayerTimes: 'Horaires de prière', qibla: 'Qibla', quran: 'Coran', dhikr: 'Dhikr', more: 'Plus', nextPrayer: 'Prochaine prière', countdown: 'Compte à rebours', location: 'Localisation', loading: 'Chargement...', search: 'Recherche', bookmarks: 'Favoris', settings: 'Paramètres', islamicCalendar: 'Calendrier islamique', language: 'Langue', theme: 'Thème', light: 'Clair', dark: 'Sombre', notifications: 'Notifications', autoLocation: 'Localisation auto', manualLocation: 'Localisation manuelle', latitude: 'Latitude', longitude: 'Longitude', calculationMethod: 'Méthode de calcul', timeFormat: 'Format de l’heure', upcomingEvents: 'Événements à venir', stats: 'Statistiques', prayersTracked: 'Prières suivies', dhikrCount: 'Total Dhikr' },
+  es: { appTitle: 'Salah Islam', prayerTimes: 'Horarios de oración', qibla: 'Qibla', quran: 'Corán', dhikr: 'Dhikr', more: 'Más', nextPrayer: 'Próxima oración', countdown: 'Cuenta regresiva', location: 'Ubicación', loading: 'Cargando...', search: 'Buscar', bookmarks: 'Marcadores', settings: 'Configuración', islamicCalendar: 'Calendario islámico', language: 'Idioma', theme: 'Tema', light: 'Claro', dark: 'Oscuro', notifications: 'Notificaciones', autoLocation: 'Ubicación automática', manualLocation: 'Ubicación manual', latitude: 'Latitud', longitude: 'Longitud', calculationMethod: 'Método de cálculo', timeFormat: 'Formato de hora', upcomingEvents: 'Próximos eventos', stats: 'Estadísticas', prayersTracked: 'Oraciones registradas', dhikrCount: 'Dhikr total' },
+  de: { appTitle: 'Salah Islam', prayerTimes: 'Gebetszeiten', qibla: 'Qibla', quran: 'Koran', dhikr: 'Dhikr', more: 'Mehr', nextPrayer: 'Nächstes Gebet', countdown: 'Countdown', location: 'Standort', loading: 'Lädt...', search: 'Suchen', bookmarks: 'Lesezeichen', settings: 'Einstellungen', islamicCalendar: 'Islamischer Kalender', language: 'Sprache', theme: 'Thema', light: 'Hell', dark: 'Dunkel', notifications: 'Benachrichtigungen', autoLocation: 'Automatischer Standort', manualLocation: 'Manueller Standort', latitude: 'Breitengrad', longitude: 'Längengrad', calculationMethod: 'Berechnungsmethode', timeFormat: 'Zeitformat', upcomingEvents: 'Kommende Ereignisse', stats: 'Statistiken', prayersTracked: 'Verfolgte Gebete', dhikrCount: 'Gesamter Dhikr' },
+};
